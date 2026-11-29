@@ -5,8 +5,14 @@
     "tagline": "솔직하게 따져보고 고른 제품만\n1번부터 번호순으로 모아요",
     "desc": "영상에서 말한 번호 그대로 찾는 제품 링크 모음. 인스타그램 @hadesag0341 · 유튜브 @igusalmal",
     "site": "https://jominsu039-code.github.io/igusalmal-links/",
-    "instagram": {"handle": "@hadesag0341", "url": "https://www.instagram.com/hadesag0341/"},
-    "youtube": {"handle": "@igusalmal", "url": "https://www.youtube.com/@igusalmal"},
+    "instagram": {
+      "handle": "@hadesag0341",
+      "url": "https://www.instagram.com/hadesag0341/"
+    },
+    "youtube": {
+      "handle": "@igusalmal",
+      "url": "https://www.youtube.com/@igusalmal"
+    },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "updated": "2026-11-29"
   },
@@ -17,9 +23,40 @@
       "summary": "4L 대용량 · 상부급수 · 통세척 · 리뷰 5.1만+",
       "price": 21990,
       "list_price": 49500,
-      "badges": ["55% 할인", "무료배송"],
+      "badges": [
+        "55% 할인",
+        "무료배송"
+      ],
       "url": "https://link.coupang.com/a/i07hpD9AIv",
       "image": "assets/item-01.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "no": 2,
+      "title": "필립스 3중날 보풀제거기 GC-026 (블루)",
+      "summary": "건전지식 · 3중날 · 상품평 4.2만 · 로켓배송",
+      "price": 11900,
+      "list_price": 25000,
+      "badges": [
+        "48% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i4ceRcSccD",
+      "image": "assets/item-02.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "no": 3,
+      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 M",
+      "summary": "M(100×180cm) · 150W · 세탁 가능 · 상품평 7.8만",
+      "price": 28900,
+      "list_price": 79500,
+      "badges": [
+        "63% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i4cjiwOwvY",
+      "image": "assets/item-03.jpg",
       "added": "2026-11-29"
     }
   ]
