@@ -30,9 +30,16 @@ def summary_html(text: str) -> str:
     return joiner.join(f"<span>{html.escape(p)}</span>" for p in parts)
 
 
+def title_html(text: str) -> str:
+    """'(RD210/화이트)' 같은 괄호 묶음은 중간에서 줄바꿈되지 않게 감싼다."""
+    esc = html.escape(text)
+    return re.sub(r"(\([^)]{1,24}\))", r'<span class="nb">\1</span>', esc)
+
+
 def card_html(item: dict) -> str:
     no = int(item["no"])
     title = html.escape(item["title"])
+    title_markup = title_html(item["title"])
     summary = summary_html(item.get("summary", ""))
     url = html.escape(item["url"], quote=True)
     image = html.escape(item["image"], quote=True)
@@ -55,7 +62,7 @@ def card_html(item: dict) -> str:
     return f"""    <a class="card" href="{url}" target="_blank" rel="noopener noreferrer" data-no="{no}" data-key="{key}" aria-label="{no}번 {title}">{chr(10)}\
       <span class="num" aria-hidden="true">{no:02d}</span>{chr(10)}\
       <div class="body">{chr(10)}\
-        <p class="name">{title}</p>{chr(10)}\
+        <p class="name">{title_markup}</p>{chr(10)}\
         <p class="sum">{summary}</p>{chr(10)}\
         <div class="price">{price_html}</div>{chr(10)}\
       </div>{chr(10)}\
