@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "channel": "이거 살 말?",
+    "title": "이거 살 말? — 번호순 제품 링크",
+    "tagline": "솔직하게 따져보고 고른 제품만\n1번부터 번호순으로 모아요",
+    "desc": "영상에서 말한 번호 그대로 찾는 제품 링크 모음. 인스타그램 @hadesag0341 · 유튜브 @igusalmal",
+    "site": "https://jominsu039-code.github.io/igusalmal-links/",
+    "instagram": {"handle": "@hadesag0341", "url": "https://www.instagram.com/hadesag0341/"},
+    "youtube": {"handle": "@igusalmal", "url": "https://www.youtube.com/@igusalmal"},
+    "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "updated": "2026-11-29"
+  },
+  "items": [
+    {
+      "no": 1,
+      "title": "홈플래닛 초음파 가습기 4L (RD210/화이트)",
+      "summary": "4L 대용량 · 상부급수 · 통세척 · 리뷰 5.1만+",
+      "price": 21990,
+      "list_price": 49500,
+      "badges": ["55% 할인", "무료배송"],
+      "url": "https://link.coupang.com/a/i07hpD9AIv",
+      "image": "assets/item-01.jpg",
+      "added": "2026-11-29"
+    }
+  ]
+}
