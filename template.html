@@ -183,7 +183,7 @@ h1{
   color:var(--muted);
 }
 .sum span{white-space:nowrap}
-.sum .d{white-space:normal;margin:0 3px;opacity:.6}
+.sum .d{white-space:normal;margin:0 4px;opacity:.55}
 .price{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
 .price b{font-size:15.5px;font-weight:800;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
 .off{
@@ -262,7 +262,7 @@ footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
     </div>
   </div>
 
-  <div class="listhead"><span>1번부터 순서대로</span><span class="count" id="count">전체 {{COUNT}}개</span></div>
+  <div class="listhead"><span>1번부터 순서대로</span><span class="count" id="count" aria-live="polite">전체 {{COUNT}}개</span></div>
 
   <main class="list" id="list">
 {{CARDS}}
