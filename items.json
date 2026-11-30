@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "items": [
     {
@@ -58,6 +58,20 @@
       "url": "https://link.coupang.com/a/i4cjiwOwvY",
       "image": "assets/item-03.jpg",
       "added": "2026-11-29"
+    },
+    {
+      "no": 4,
+      "title": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "summary": "핸디형 · 유선 · 물통 0.28L · 상품평 5.3만+",
+      "price": 26990,
+      "list_price": 59900,
+      "badges": [
+        "54% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i5vdUWjzMW",
+      "image": "assets/item-04.jpg",
+      "added": "2026-11-30"
     }
   ]
 }
