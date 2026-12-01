@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "items": [
     {
@@ -87,6 +87,21 @@
       "url": "https://link.coupang.com/a/i7FoW6V0TI",
       "image": "assets/item-05.jpg",
       "added": "2026-12-01"
+    },
+    {
+      "no": 6,
+      "title": "신일 침구 청소기 SVC-BCL20 (혼합색상)",
+      "summary": "유선 300W · 분당 8,000회 진동 · UV살균 · 헤파필터 · 리뷰 992",
+      "price": 49900,
+      "list_price": 82000,
+      "badges": [
+        "39% 할인",
+        "무료배송",
+        "오늘 도착"
+      ],
+      "url": "https://link.coupang.com/a/i8wHCPOw8r",
+      "image": "assets/item-06.jpg",
+      "added": "2026-12-02"
     }
   ]
 }
