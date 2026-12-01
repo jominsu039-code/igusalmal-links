@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-11-30"
+    "updated": "2026-12-01"
   },
   "items": [
     {
@@ -72,6 +72,22 @@
       "url": "https://link.coupang.com/a/i5vdUWjzMW",
       "image": "assets/item-04.jpg",
       "added": "2026-11-30"
+    },
+    {
+      "no": 5,
+      "title": "88그로스 화장실 무선 전동 욕실 청소기 (BP202501WH)",
+      "summary": "무선 · 1.1kg · 100분 · 브러시 6종 · 상품평 4,132",
+      "price": 25800,
+      "list_price": 25800,
+      "badges": [
+        "쿠폰 1",
+        "000원",
+        "무료배송",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/i7FoW6V0TI",
+      "image": "assets/item-05.jpg",
+      "added": "2026-12-01"
     }
   ]
 }
