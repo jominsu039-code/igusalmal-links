@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-03"
+    "updated": "2026-12-04"
   },
   "items": [
     {
@@ -117,6 +117,21 @@
       "url": "https://link.coupang.com/a/i9UZjCYj12",
       "image": "assets/item-07.jpg",
       "added": "2026-12-03"
+    },
+    {
+      "no": 8,
+      "title": "신일 보이는 두유제조기 1.2L 3세대 (1200ml·혼합색상)",
+      "summary": "1.2L(뜨거운 조리 1L) · 유리 투명창 · 7가지 모드 · 12시간 예약 · 55℃ 보온",
+      "price": 120700,
+      "list_price": 150800,
+      "badges": [
+        "쿠폰 시 119",
+        "700원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jbTCVLDTz2",
+      "image": "assets/item-08.jpg",
+      "added": "2026-12-04"
     }
   ]
 }
