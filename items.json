@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "items": [
     {
@@ -160,6 +160,21 @@
       "url": "https://link.coupang.com/a/jfufWjbcjc",
       "image": "assets/item-10.jpg",
       "added": "2026-12-06"
+    },
+    {
+      "no": 11,
+      "title": "샤오미 스마트 공기청정기4 컴팩트 48㎡ (AC-M18-SC)",
+      "summary": "초미세먼지 제거 · AI 맞춤 · 27W 저전력 · 48㎡",
+      "price": 116230,
+      "list_price": 158000,
+      "badges": [
+        "카드·쿠폰 시 112",
+        "260원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jgVSBiGF9E",
+      "image": "assets/item-11.jpg",
+      "added": "2026-12-07"
     }
   ]
 }
