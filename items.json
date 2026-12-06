@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-05"
+    "updated": "2026-12-06"
   },
   "items": [
     {
@@ -145,6 +145,21 @@
       "url": "https://link.coupang.com/a/jdFo1hxrgW",
       "image": "assets/item-09.jpg",
       "added": "2026-12-05"
+    },
+    {
+      "no": 10,
+      "title": "틴도우 스마트 물걸레 로봇청소기 BR151 (화이트)",
+      "summary": "높이 7.4cm · 자동 물 분사 · 자동 충전 · 1년 보증 · 리뷰 3,786",
+      "price": 127900,
+      "list_price": 229900,
+      "badges": [
+        "쿠폰 시 123",
+        "900원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jfufWjbcjc",
+      "image": "assets/item-10.jpg",
+      "added": "2026-12-06"
     }
   ]
 }
