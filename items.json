@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-07"
+    "updated": "2026-12-08"
   },
   "items": [
     {
@@ -175,6 +175,20 @@
       "url": "https://link.coupang.com/a/jgVSBiGF9E",
       "image": "assets/item-11.jpg",
       "added": "2026-12-07"
+    },
+    {
+      "no": 12,
+      "title": "루메나 온풍기 WARMER POT PRO (어반그레이)",
+      "summary": "탁상형 1,500W · 리뷰 1,007 · 온열 만족 64% · 웰컴백 쿠폰 시 67,000원",
+      "price": 79000,
+      "list_price": 99000,
+      "badges": [
+        "20% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jiGA3XZVQa",
+      "image": "assets/item-12.jpg",
+      "added": "2026-12-08"
     }
   ]
 }
