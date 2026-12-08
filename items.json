@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "items": [
     {
@@ -189,6 +189,21 @@
       "url": "https://link.coupang.com/a/jiGA3XZVQa",
       "image": "assets/item-12.jpg",
       "added": "2026-12-08"
+    },
+    {
+      "no": 13,
+      "title": "한경희생활과학 2in1 멀티 살균 스팀청소기 HSM-1010TI (화이트)",
+      "summary": "100°C 고온 스팀 · 스탠드+핸디 2in1 · 리뷰 2,679",
+      "price": 99000,
+      "list_price": 99000,
+      "badges": [
+        "쿠폰 시 97",
+        "000원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jj5k9lQKtw",
+      "image": "assets/item-13.jpg",
+      "added": "2026-12-09"
     }
   ]
 }
