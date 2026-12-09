@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-09"
+    "updated": "2026-12-10"
   },
   "items": [
     {
@@ -204,6 +204,21 @@
       "url": "https://link.coupang.com/a/jj5k9lQKtw",
       "image": "assets/item-13.jpg",
       "added": "2026-12-09"
+    },
+    {
+      "no": 14,
+      "title": "일월 숲속애 온수매트 온수 G-16D, 더블(150 x 200 cm)",
+      "summary": "30~55℃ 조절 · 좌우 분리난방 · 리뷰 11,242",
+      "price": 139000,
+      "list_price": 237700,
+      "badges": [
+        "쿠폰 시 134",
+        "000원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jlY6BdA1FQ",
+      "image": "assets/item-14.jpg",
+      "added": "2026-12-10"
     }
   ]
 }
