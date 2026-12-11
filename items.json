@@ -1,238 +1,251 @@
 {
- "meta": {
-  "channel": "이거 살 말?",
-  "title": "이거 살 말? — 번호순 제품 링크",
-  "tagline": "솔직하게 따져보고 고른 제품만\n1번부터 번호순으로 모아요",
-  "desc": "영상에서 말한 번호 그대로 찾는 제품 링크 모음. 인스타그램 @hadesag0341 · 유튜브 @igusalmal",
-  "site": "https://jominsu039-code.github.io/igusalmal-links/",
-  "instagram": {
-   "handle": "@hadesag0341",
-   "url": "https://www.instagram.com/hadesag0341/"
+  "meta": {
+    "channel": "이거 살 말?",
+    "title": "이거 살 말? — 번호순 제품 링크",
+    "tagline": "솔직하게 따져보고 고른 제품만\n1번부터 번호순으로 모아요",
+    "desc": "영상에서 말한 번호 그대로 찾는 제품 링크 모음. 인스타그램 @hadesag0341 · 유튜브 @igusalmal",
+    "site": "https://jominsu039-code.github.io/igusalmal-links/",
+    "instagram": {
+      "handle": "@hadesag0341",
+      "url": "https://www.instagram.com/hadesag0341/"
+    },
+    "youtube": {
+      "handle": "@igusalmal",
+      "url": "https://www.youtube.com/@igusalmal"
+    },
+    "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "updated": "2026-12-12"
   },
-  "youtube": {
-   "handle": "@igusalmal",
-   "url": "https://www.youtube.com/@igusalmal"
-  },
-  "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "updated": "2026-12-11"
- },
- "items": [
-  {
-   "no": 1,
-   "title": "홈플래닛 초음파 가습기 4L (RD210/화이트)",
-   "summary": "4L 대용량 · 상부급수 · 통세척 · 리뷰 5.1만+",
-   "price": 21990,
-   "list_price": 49500,
-   "badges": [
-    "55% 할인",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/i07hpD9AIv",
-   "image": "assets/item-01.jpg",
-   "added": "2026-11-29"
-  },
-  {
-   "no": 2,
-   "title": "필립스 3중날 보풀제거기 GC-026 (블루)",
-   "summary": "건전지식 · 3중날 · 상품평 4.2만 · 로켓배송",
-   "price": 11900,
-   "list_price": 25000,
-   "badges": [
-    "48% 할인",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/i4ceRcSccD",
-   "image": "assets/item-02.jpg",
-   "added": "2026-11-29"
-  },
-  {
-   "no": 3,
-   "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 M",
-   "summary": "M(100×180cm) · 150W · 세탁 가능 · 상품평 7.8만",
-   "price": 28900,
-   "list_price": 79500,
-   "badges": [
-    "63% 할인",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/i4cjiwOwvY",
-   "image": "assets/item-03.jpg",
-   "added": "2026-11-29"
-  },
-  {
-   "no": 4,
-   "title": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
-   "summary": "핸디형 · 유선 · 물통 0.28L · 상품평 5.3만+",
-   "price": 26990,
-   "list_price": 59900,
-   "badges": [
-    "54% 할인",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/i5vdUWjzMW",
-   "image": "assets/item-04.jpg",
-   "added": "2026-11-30"
-  },
-  {
-   "no": 5,
-   "title": "88그로스 화장실 무선 전동 욕실 청소기 (BP202501WH)",
-   "summary": "무선 · 1.1kg · 100분 · 브러시 6종 · 상품평 4,132",
-   "price": 25800,
-   "list_price": 25800,
-   "badges": [
-    "쿠폰 1천원",
-    "무료배송",
-    "로켓배송"
-   ],
-   "url": "https://link.coupang.com/a/i7FoW6V0TI",
-   "image": "assets/item-05.jpg",
-   "added": "2026-12-01"
-  },
-  {
-   "no": 6,
-   "title": "신일 침구 청소기 SVC-BCL20 (혼합색상)",
-   "summary": "유선 300W · 분당 8,000회 진동 · UV살균 · 헤파필터 · 리뷰 992",
-   "price": 49900,
-   "list_price": 82000,
-   "badges": [
-    "39% 할인",
-    "무료배송",
-    "오늘 도착"
-   ],
-   "url": "https://link.coupang.com/a/i8wHCPOw8r",
-   "image": "assets/item-06.jpg",
-   "added": "2026-12-02"
-  },
-  {
-   "no": 7,
-   "title": "재원전자 버디쿡 에어프라이어 3.9L (BD8002S/블랙)",
-   "summary": "3.9L 바스켓 · 다이얼식 · 스테인리스 · 리뷰 13,920",
-   "price": 43900,
-   "list_price": 43900,
-   "badges": [
-    "쿠폰 시 42,900원",
-    "무료배송",
-    "새벽 도착"
-   ],
-   "url": "https://link.coupang.com/a/i9UZjCYj12",
-   "image": "assets/item-07.jpg",
-   "added": "2026-12-03"
-  },
-  {
-   "no": 8,
-   "title": "신일 보이는 두유제조기 1.2L 3세대 (1200ml·혼합색상)",
-   "summary": "1.2L(뜨거운 조리 1L) · 유리 투명창 · 7가지 모드 · 12시간 예약 · 55℃ 보온",
-   "price": 120700,
-   "list_price": 150800,
-   "badges": [
-    "쿠폰 시 119,700원",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jbTCVLDTz2",
-   "image": "assets/item-08.jpg",
-   "added": "2026-12-04"
-  },
-  {
-   "no": 9,
-   "title": "돌체구스토 지니오S 베이직 캡슐 커피머신 (9784/화이트)",
-   "summary": "15바 압력 · 30초 예열 · 0.8L · 핫앤쿨 · 2kg",
-   "price": 68110,
-   "list_price": 129000,
-   "badges": [
-    "쿠폰 시 62,210원",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jdFo1hxrgW",
-   "image": "assets/item-09.jpg",
-   "added": "2026-12-05"
-  },
-  {
-   "no": 10,
-   "title": "틴도우 스마트 물걸레 로봇청소기 BR151 (화이트)",
-   "summary": "높이 7.4cm · 자동 물 분사 · 자동 충전 · 1년 보증 · 리뷰 3,786",
-   "price": 127900,
-   "list_price": 229900,
-   "badges": [
-    "쿠폰 시 123",
-    "900원",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jfufWjbcjc",
-   "image": "assets/item-10.jpg",
-   "added": "2026-12-06"
-  },
-  {
-   "no": 11,
-   "title": "샤오미 스마트 공기청정기4 컴팩트 48㎡ (AC-M18-SC)",
-   "summary": "초미세먼지 제거 · AI 맞춤 · 27W 저전력 · 48㎡",
-   "price": 116230,
-   "list_price": 158000,
-   "badges": [
-    "카드·쿠폰 시 112",
-    "260원",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jgVSBiGF9E",
-   "image": "assets/item-11.jpg",
-   "added": "2026-12-07"
-  },
-  {
-   "no": 12,
-   "title": "루메나 온풍기 WARMER POT PRO (어반그레이)",
-   "summary": "탁상형 1,500W · 리뷰 1,007 · 온열 만족 64% · 웰컴백 쿠폰 시 67,000원",
-   "price": 79000,
-   "list_price": 99000,
-   "badges": [
-    "20% 할인",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jiGA3XZVQa",
-   "image": "assets/item-12.jpg",
-   "added": "2026-12-08"
-  },
-  {
-   "no": 13,
-   "title": "한경희생활과학 2in1 멀티 살균 스팀청소기 HSM-1010TI (화이트)",
-   "summary": "100°C 고온 스팀 · 스탠드+핸디 2in1 · 리뷰 2,679",
-   "price": 99000,
-   "list_price": 99000,
-   "badges": [
-    "쿠폰 시 97",
-    "000원",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jj5k9lQKtw",
-   "image": "assets/item-13.jpg",
-   "added": "2026-12-09"
-  },
-  {
-   "no": 14,
-   "title": "일월 숲속애 온수매트 온수 G-16D, 더블(150 x 200 cm)",
-   "summary": "30~55℃ 조절 · 좌우 분리난방 · 리뷰 11,242",
-   "price": 139000,
-   "list_price": 237700,
-   "badges": [
-    "쿠폰 시 134",
-    "000원",
-    "무료배송"
-   ],
-   "url": "https://link.coupang.com/a/jlY6BdA1FQ",
-   "image": "assets/item-14.jpg",
-   "added": "2026-12-10"
-  },
-  {
-   "no": 15,
-   "title": "풀리오 목 어깨 두드림 온열 마사지기 V3, N003, 다크퍼플",
-   "summary": "안마볼 3개·30cm · 38℃ 온열 · 상품평 887",
-   "price": 122000,
-   "list_price": 266000,
-   "badges": [
-    "54% 할인",
-    "로켓배송"
-   ],
-   "url": "https://link.coupang.com/a/jnyYkCJbu8",
-   "image": "assets/item-15.jpg",
-   "added": "2026-12-11"
-  }
- ]
+  "items": [
+    {
+      "no": 1,
+      "title": "홈플래닛 초음파 가습기 4L (RD210/화이트)",
+      "summary": "4L 대용량 · 상부급수 · 통세척 · 리뷰 5.1만+",
+      "price": 21990,
+      "list_price": 49500,
+      "badges": [
+        "55% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i07hpD9AIv",
+      "image": "assets/item-01.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "no": 2,
+      "title": "필립스 3중날 보풀제거기 GC-026 (블루)",
+      "summary": "건전지식 · 3중날 · 상품평 4.2만 · 로켓배송",
+      "price": 11900,
+      "list_price": 25000,
+      "badges": [
+        "48% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i4ceRcSccD",
+      "image": "assets/item-02.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "no": 3,
+      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25) 북극곰 M",
+      "summary": "M(100×180cm) · 150W · 세탁 가능 · 상품평 7.8만",
+      "price": 28900,
+      "list_price": 79500,
+      "badges": [
+        "63% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i4cjiwOwvY",
+      "image": "assets/item-03.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "no": 4,
+      "title": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "summary": "핸디형 · 유선 · 물통 0.28L · 상품평 5.3만+",
+      "price": 26990,
+      "list_price": 59900,
+      "badges": [
+        "54% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/i5vdUWjzMW",
+      "image": "assets/item-04.jpg",
+      "added": "2026-11-30"
+    },
+    {
+      "no": 5,
+      "title": "88그로스 화장실 무선 전동 욕실 청소기 (BP202501WH)",
+      "summary": "무선 · 1.1kg · 100분 · 브러시 6종 · 상품평 4,132",
+      "price": 25800,
+      "list_price": 25800,
+      "badges": [
+        "쿠폰 1천원",
+        "무료배송",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/i7FoW6V0TI",
+      "image": "assets/item-05.jpg",
+      "added": "2026-12-01"
+    },
+    {
+      "no": 6,
+      "title": "신일 침구 청소기 SVC-BCL20 (혼합색상)",
+      "summary": "유선 300W · 분당 8,000회 진동 · UV살균 · 헤파필터 · 리뷰 992",
+      "price": 49900,
+      "list_price": 82000,
+      "badges": [
+        "39% 할인",
+        "무료배송",
+        "오늘 도착"
+      ],
+      "url": "https://link.coupang.com/a/i8wHCPOw8r",
+      "image": "assets/item-06.jpg",
+      "added": "2026-12-02"
+    },
+    {
+      "no": 7,
+      "title": "재원전자 버디쿡 에어프라이어 3.9L (BD8002S/블랙)",
+      "summary": "3.9L 바스켓 · 다이얼식 · 스테인리스 · 리뷰 13,920",
+      "price": 43900,
+      "list_price": 43900,
+      "badges": [
+        "쿠폰 시 42,900원",
+        "무료배송",
+        "새벽 도착"
+      ],
+      "url": "https://link.coupang.com/a/i9UZjCYj12",
+      "image": "assets/item-07.jpg",
+      "added": "2026-12-03"
+    },
+    {
+      "no": 8,
+      "title": "신일 보이는 두유제조기 1.2L 3세대 (1200ml·혼합색상)",
+      "summary": "1.2L(뜨거운 조리 1L) · 유리 투명창 · 7가지 모드 · 12시간 예약 · 55℃ 보온",
+      "price": 120700,
+      "list_price": 150800,
+      "badges": [
+        "쿠폰 시 119,700원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jbTCVLDTz2",
+      "image": "assets/item-08.jpg",
+      "added": "2026-12-04"
+    },
+    {
+      "no": 9,
+      "title": "돌체구스토 지니오S 베이직 캡슐 커피머신 (9784/화이트)",
+      "summary": "15바 압력 · 30초 예열 · 0.8L · 핫앤쿨 · 2kg",
+      "price": 68110,
+      "list_price": 129000,
+      "badges": [
+        "쿠폰 시 62,210원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jdFo1hxrgW",
+      "image": "assets/item-09.jpg",
+      "added": "2026-12-05"
+    },
+    {
+      "no": 10,
+      "title": "틴도우 스마트 물걸레 로봇청소기 BR151 (화이트)",
+      "summary": "높이 7.4cm · 자동 물 분사 · 자동 충전 · 1년 보증 · 리뷰 3,786",
+      "price": 127900,
+      "list_price": 229900,
+      "badges": [
+        "쿠폰 시 123",
+        "900원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jfufWjbcjc",
+      "image": "assets/item-10.jpg",
+      "added": "2026-12-06"
+    },
+    {
+      "no": 11,
+      "title": "샤오미 스마트 공기청정기4 컴팩트 48㎡ (AC-M18-SC)",
+      "summary": "초미세먼지 제거 · AI 맞춤 · 27W 저전력 · 48㎡",
+      "price": 116230,
+      "list_price": 158000,
+      "badges": [
+        "카드·쿠폰 시 112",
+        "260원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jgVSBiGF9E",
+      "image": "assets/item-11.jpg",
+      "added": "2026-12-07"
+    },
+    {
+      "no": 12,
+      "title": "루메나 온풍기 WARMER POT PRO (어반그레이)",
+      "summary": "탁상형 1,500W · 리뷰 1,007 · 온열 만족 64% · 웰컴백 쿠폰 시 67,000원",
+      "price": 79000,
+      "list_price": 99000,
+      "badges": [
+        "20% 할인",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jiGA3XZVQa",
+      "image": "assets/item-12.jpg",
+      "added": "2026-12-08"
+    },
+    {
+      "no": 13,
+      "title": "한경희생활과학 2in1 멀티 살균 스팀청소기 HSM-1010TI (화이트)",
+      "summary": "100°C 고온 스팀 · 스탠드+핸디 2in1 · 리뷰 2,679",
+      "price": 99000,
+      "list_price": 99000,
+      "badges": [
+        "쿠폰 시 97",
+        "000원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jj5k9lQKtw",
+      "image": "assets/item-13.jpg",
+      "added": "2026-12-09"
+    },
+    {
+      "no": 14,
+      "title": "일월 숲속애 온수매트 온수 G-16D, 더블(150 x 200 cm)",
+      "summary": "30~55℃ 조절 · 좌우 분리난방 · 리뷰 11,242",
+      "price": 139000,
+      "list_price": 237700,
+      "badges": [
+        "쿠폰 시 134",
+        "000원",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/a/jlY6BdA1FQ",
+      "image": "assets/item-14.jpg",
+      "added": "2026-12-10"
+    },
+    {
+      "no": 15,
+      "title": "풀리오 목 어깨 두드림 온열 마사지기 V3, N003, 다크퍼플",
+      "summary": "안마볼 3개·30cm · 38℃ 온열 · 상품평 887",
+      "price": 122000,
+      "list_price": 266000,
+      "badges": [
+        "54% 할인",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/jnyYkCJbu8",
+      "image": "assets/item-15.jpg",
+      "added": "2026-12-11"
+    },
+    {
+      "no": 16,
+      "title": "듀플렉스 제습기 11L, D11 (화이트)",
+      "summary": "일일제습량 11L · 물통 2L · 연속배수 · 상품평 2,177",
+      "price": 116000,
+      "list_price": 249000,
+      "badges": [
+        "53% 할인"
+      ],
+      "url": "https://link.coupang.com/a/jplg1vXukC",
+      "image": "assets/item-16.jpg",
+      "added": "2026-12-12"
+    }
+  ]
 }
