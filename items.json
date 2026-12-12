@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "items": [
     {
@@ -247,6 +247,20 @@
       "url": "https://link.coupang.com/a/jplg1vXukC",
       "image": "assets/item-16.jpg",
       "added": "2026-12-12"
+    },
+    {
+      "no": 17,
+      "title": "미닉스 미니 식기세척기 PRO 3인용, 그레이지, MNDW-110G",
+      "summary": "3인용 카운터탑 · 물 5.5L · 자동 문열림 · 상품평 1,100여",
+      "price": 318000,
+      "list_price": 619000,
+      "badges": [
+        "48% 할인",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/jqYfh0msNg",
+      "image": "assets/item-17.jpg",
+      "added": "2026-12-13"
     }
   ]
 }
