@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "items": [
     {
@@ -275,6 +275,19 @@
       "url": "https://link.coupang.com/a/jsVGHdNqoe",
       "image": "assets/item-18.jpg",
       "added": "2026-12-14"
+    },
+    {
+      "no": 19,
+      "title": "홈플래닛 무선 핸디 청소기 (WL05, WL05A, UC-H502, 화이트)",
+      "summary": "0.65kg · 6,000Pa · 최대 20분 · 상품평 7,705 · 평점 4.5",
+      "price": 27990,
+      "list_price": null,
+      "badges": [
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/juAJptRG9c",
+      "image": "assets/item-19.jpg",
+      "added": "2026-12-15"
     }
   ]
 }
