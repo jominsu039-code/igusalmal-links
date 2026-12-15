@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "items": [
     {
@@ -288,6 +288,20 @@
       "url": "https://link.coupang.com/a/juAJptRG9c",
       "image": "assets/item-19.jpg",
       "added": "2026-12-15"
+    },
+    {
+      "no": 20,
+      "title": "닌자 블라스트 포터블 블렌더 (BC151KRNV, 네이비)",
+      "summary": "530mL · 최대 블렌딩 470mL · 30초 원터치 · USB-C 충전 · 6중날",
+      "price": 60410,
+      "list_price": 150000,
+      "badges": [
+        "59% 할인",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/jvJbzAbAjY",
+      "image": "assets/item-20.jpg",
+      "added": "2026-12-16"
     }
   ]
 }
