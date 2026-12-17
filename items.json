@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "items": [
     {
@@ -302,6 +302,20 @@
       "url": "https://link.coupang.com/a/jvJbzAbAjY",
       "image": "assets/item-20.jpg",
       "added": "2026-12-16"
+    },
+    {
+      "no": 21,
+      "title": "한경희 UV-C 초음파 세척기 (SHF-GC900, 화이트)",
+      "summary": "304 스테인리스 600mL · 초당 45,000회 초음파 · 4구 UV-C 살균 · 3단계 타이머",
+      "price": 47310,
+      "list_price": 78850,
+      "badges": [
+        "40% 할인",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/jvI7UmhXFY",
+      "image": "assets/item-21.jpg",
+      "added": "2026-12-17"
     }
   ]
 }
