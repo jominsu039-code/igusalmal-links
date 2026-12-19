@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-17"
+    "updated": "2026-12-19"
   },
   "items": [
     {
@@ -316,6 +316,20 @@
       "url": "https://link.coupang.com/a/jvI7UmhXFY",
       "image": "assets/item-21.jpg",
       "added": "2026-12-17"
+    },
+    {
+      "no": 22,
+      "title": "필립스 3000 시리즈 에그 쿠커 (HD9137/90)",
+      "summary": "달걀 6구 한 번에 · 계량컵 눈금으로 반숙·완숙 · 6구 투명 뚜껑 · 400W",
+      "price": 25410,
+      "list_price": 57500,
+      "badges": [
+        "약 56% 할인",
+        "로켓배송"
+      ],
+      "url": "https://link.coupang.com/a/jzdIvODHJk",
+      "image": "assets/item-22.jpg",
+      "added": "2026-12-19"
     }
   ]
 }
