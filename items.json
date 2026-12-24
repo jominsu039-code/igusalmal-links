@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-22"
+    "updated": "2026-12-25"
   },
   "items": [
     {
@@ -388,6 +388,21 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=6263564098&itemId=19636324902",
       "image": "assets/item-26.jpg",
       "added": "2026-12-22"
+    },
+    {
+      "no": 27,
+      "title": "닥터김강 전동 발각질제거기 (3단계 롤러·USB 충전식)",
+      "summary": "3단계 롤러 · 2단계 속도조절 · LED 라이트 · USB 충전식 · 충전 3시간/사용 60분",
+      "price": 17140,
+      "list_price": 69900,
+      "badges": [
+        "75% 할인",
+        "무료배송",
+        "내일 도착"
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=6956242905&itemId=16918378137",
+      "image": "assets/item-27.jpg",
+      "added": "2026-12-25"
     }
   ]
 }
