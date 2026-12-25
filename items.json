@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   "items": [
     {
@@ -403,6 +403,21 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=6956242905&itemId=16918378137",
       "image": "assets/item-27.jpg",
       "added": "2026-12-25"
+    },
+    {
+      "no": 28,
+      "title": "도무스 낭만 플러스 전기그릴 (WG-707HY, 민트)",
+      "summary": "700W · 강화유리 뚜껑 · 불소수지 코팅 · 1~2인용 · ON/OFF 1단계",
+      "price": 17390,
+      "list_price": 29000,
+      "badges": [
+        "40% 할인",
+        "로켓배송",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=5047878184&itemId=6804827715",
+      "image": "assets/item-28.jpg",
+      "added": "2026-12-26"
     }
   ]
 }
