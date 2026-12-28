@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-26"
+    "updated": "2026-12-28"
   },
   "items": [
     {
@@ -418,6 +418,21 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=5047878184&itemId=6804827715",
       "image": "assets/item-28.jpg",
       "added": "2026-12-26"
+    },
+    {
+      "no": 29,
+      "title": "오리온 초코송이 50g × 25개",
+      "summary": "10g당 149원 · 역대 최저가 · 최근 3주 평균 19,263원보다 3% 저렴 · 최대적립 931원",
+      "price": 18630,
+      "list_price": null,
+      "badges": [
+        "역대 최저가",
+        "로켓배송",
+        "25개 묶음"
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=7608795302&itemId=26925752792",
+      "image": "assets/item-29.jpg",
+      "added": "2026-12-28"
     }
   ]
 }
