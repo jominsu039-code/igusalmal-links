@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "items": [
     {
@@ -433,6 +433,21 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=7608795302&itemId=26925752792",
       "image": "assets/item-29.jpg",
       "added": "2026-12-28"
+    },
+    {
+      "no": 30,
+      "title": "메이튼 휴대용 무선 타이어 공기압 주입기 (6000mAh, 블랙)",
+      "summary": "6000mAh 무선 · 최대 150psi · 오토스탑 · 노즐 4종 · 하드케이스",
+      "price": 21000,
+      "list_price": 31990,
+      "badges": [
+        "34% 할인",
+        "로켓배송",
+        "무료배송"
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=7473064469&itemId=19503635817",
+      "image": "assets/item-30.jpg",
+      "added": "2026-12-29"
     }
   ]
 }
