@@ -14,7 +14,7 @@
       "url": "https://www.youtube.com/@igusalmal"
     },
     "disclosure": "이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "items": [
     {
@@ -448,6 +448,21 @@
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=7473064469&itemId=19503635817",
       "image": "assets/item-30.jpg",
       "added": "2026-12-29"
+    },
+    {
+      "no": 31,
+      "title": "해브유 가정용 무선 진공 포장기 (건습 겸용, ZY-003KC)",
+      "summary": "무선 · 건습 겸용 · 원터치 자동 밀봉 · 빅 사이즈 투입구 · 430g",
+      "price": 19700,
+      "list_price": 42000,
+      "badges": [
+        "53% 할인",
+        "무선",
+        "건습 겸용"
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4120551&pageKey=9168118034&itemId=27015665201",
+      "image": "assets/item-31.jpg",
+      "added": "2026-12-30"
     }
   ]
 }
